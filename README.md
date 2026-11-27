@@ -8,7 +8,9 @@ pip install -e .
 ```
 
 ```bash
-python -m streamstats analyze logs.jsonl --format [jsonl/csv] --output report.json [--skip-invalid]
+python -m streamstats analyze [INPUT PATH/NAME] --format [jsonl/csv] --output [OUTPUT PATH/NAME] [--skip-invalid]
+
+python -m streamstats analyze examples/test.jsonl --format jsonl --output report.json
 ```
 ## Проверка
 ```bash
