@@ -13,4 +13,5 @@ python -m streamstats analyze logs.jsonl --format [jsonl/csv] --output report.js
 ## Проверка
 ```bash
 python -m pytest
+ruff check .
 ```
