@@ -10,3 +10,7 @@ pip install -e ".[test]"
 ```bash
 python -m streamstats analyze logs.jsonl --format [jsonl/csv] --output report.json [--skip-invalid]
 ```
+## Проверка
+```bash
+python -m pytest
+```
