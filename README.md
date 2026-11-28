@@ -2,7 +2,7 @@
 
 ## Установка
 ```bash
-python -m venv .venv
+python / py -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate / .venv\bin\activate.bat
 pip install -e .
 ```
